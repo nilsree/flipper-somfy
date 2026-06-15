@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python virtualenv
+.venv/
+
+# Build artifacts
+dist/
+
+# Editor / generated
+.vscode/compile_commands.json
+
+# Personal Somfy remote data (real serials + rolling counters)
+remotes/*.somfy
+
+# Captured RF / research with real device identifiers
+research/
+*.sub

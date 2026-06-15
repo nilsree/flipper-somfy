@@ -1,0 +1,23 @@
+App(
+    appid="somfy_rts",
+    name="Somfy RTS Remote",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="somfy_rts_app",
+    stack_size=4 * 1024,
+    fap_category="Sub-GHz",
+    fap_version="1.0",
+    fap_icon="icon.png",
+    fap_description="Somfy RTS remote emulator. Stores remotes with their own rolling counter and sends Up/My/Down/Prog over Sub-GHz (433.42 MHz). Supports virtual (new identity) and spoofed (cloned) remotes.",
+    fap_author="nils.ree",
+    fap_icon_assets="images",
+    requires=[
+        "gui",
+        "storage",
+    ],
+    sources=[
+        "somfy_app.c",
+        "scenes/*.c",
+        "protocol/somfy_protocol.c",
+        "storage/somfy_storage.c",
+    ],
+)
