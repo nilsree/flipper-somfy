@@ -123,7 +123,7 @@ RF timing (µs): wake-up 9415 high / 89565 low (once); hardware sync 2416/2416
 (×2 first frame, ×7 repeats); software sync 4550/604; data Manchester with a
 604 µs half-symbol (bit 1 = low→high, bit 0 = high→low); 30415 inter-frame gap.
 
-The encoder is verified byte-for-byte against four real captured frames — see
+The encoder is verified byte-for-byte against synthetic test vectors — see
 `protocol/test_frame.c`:
 
 ```sh
@@ -145,3 +145,7 @@ scenes/                      one file per scene + the custom control view
 ## Legal
 
 For use only on Somfy equipment you own or are authorised to operate.
+
+## License
+
+Licensed under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
